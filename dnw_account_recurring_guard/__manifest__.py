@@ -9,6 +9,6 @@
     "license": "LGPL-3",
     "depends": ["account"],
     "data": ["views/account_move_views.xml"],
-    "images": ["static/description/cover.png", "static/description/cover_screenshot.png"],
+    "images": ["static/description/cover.png"],
     "installable": True,
 }
