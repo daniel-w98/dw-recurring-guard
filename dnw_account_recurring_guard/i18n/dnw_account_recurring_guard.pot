@@ -1,0 +1,43 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dnw_account_recurring_guard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20260619\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 03:32+0000\n"
+"PO-Revision-Date: 2026-12-25 03:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: dnw_account_recurring_guard
+#: model:ir.model,name:dnw_account_recurring_guard.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: dnw_account_recurring_guard
+#: model:ir.model.fields,field_description:dnw_account_recurring_guard.field_account_bank_statement_line__dnw_recurring_twice
+#: model:ir.model.fields,field_description:dnw_account_recurring_guard.field_account_move__dnw_recurring_twice
+#: model_terms:ir.ui.view,arch_db:dnw_account_recurring_guard.view_account_invoice_filter
+#: model_terms:ir.ui.view,arch_db:dnw_account_recurring_guard.view_account_move_filter
+msgid "Recurring Twice"
+msgstr ""
+
+#. module: dnw_account_recurring_guard
+#. odoo-python
+#: code:addons/dnw_account_recurring_guard/models/account_move.py:0
+msgid ""
+"The recurring series already has an entry on %s, so no second one was "
+"created."
+msgstr ""
+
+#. module: dnw_account_recurring_guard
+#: model:ir.model.fields,help:dnw_account_recurring_guard.field_account_bank_statement_line__dnw_recurring_twice
+#: model:ir.model.fields,help:dnw_account_recurring_guard.field_account_move__dnw_recurring_twice
+msgid "The same recurring series has more than one entry in this month."
+msgstr ""
