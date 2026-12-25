@@ -1,6 +1,6 @@
 {
     "name": "Recurring Entry Guard",
-    "version": "18.0.1.0.0",
+    "version": "17.0.1.0.0",
     "summary": "Stops recurring invoices, bills and entries from being booked twice after a reset to draft",
     "category": "Accounting/Accounting",
     "author": "Daniel Widjojo",

@@ -2,7 +2,7 @@
 
 ## Problem
 
-You have a monthly invoice of 1,000 with Auto-post. You reset one to draft, correct it and post it again. In Odoo 18, every following month is now booked twice. After a second reset, three times. We repeated this on Odoo 18 and 17 before we built the module.
+You have a monthly invoice of 1,000 with Auto-post. You reset one to draft, correct it and post it again. In Odoo 17, every following month is now booked twice. After a second reset, three times. We repeated this on Odoo 18 and 17 before we built the module.
 
 ## The module must
 

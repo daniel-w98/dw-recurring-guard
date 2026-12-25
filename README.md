@@ -1,4 +1,4 @@
-# Recurring Entry Guard for Odoo 18
+# Recurring Entry Guard for Odoo 17
 
 Stops recurring invoices, bills and entries from being booked twice after a reset to draft. Free and open source.
 
@@ -6,7 +6,7 @@ Stops recurring invoices, bills and entries from being booked twice after a rese
 
 ## The problem
 
-You have a monthly invoice of 1,000 with Auto-post. You reset one to draft, correct it and post it again. In Odoo 18, every following month is now booked twice. After a second reset, three times.
+You have a monthly invoice of 1,000 with Auto-post. You reset one to draft, correct it and post it again. In Odoo 17, every following month is now booked twice. After a second reset, three times.
 
 ## What it does
 
@@ -18,7 +18,7 @@ You have a monthly invoice of 1,000 with Auto-post. You reset one to draft, corr
 
 ## Install
 
-1. Download this repository, branch `18.0`, and add its folder to `addons_path`.
+1. Download this repository, branch `17.0`, and add its folder to `addons_path`.
 2. Restart Odoo. Turn on developer mode and choose **Apps > Update Apps List**.
 3. Remove the **Apps** filter, search for **Recurring Entry Guard** and press **Activate**.
 
@@ -26,7 +26,7 @@ It needs: Invoicing. Try new modules on a copy of your database first.
 
 ## Good to know
 
-- This branch is for Odoo 18. Branch `17.0` is for Odoo 17.
+- This branch is for Odoo 17. Branch `18.0` is for Odoo 18.
 - The module never cancels, deletes or changes an entry that exists.
 - The filter shows entries of one series in the same month. A second one that you made on purpose is shown as well.
 - If you cancel the next draft, the series stops, as in Odoo 19.

@@ -1,4 +1,4 @@
-# Test report: Recurring Entry Guard, Odoo 18
+# Test report: Recurring Entry Guard, Odoo 17
 
 Date: 25 December 2026.
 
